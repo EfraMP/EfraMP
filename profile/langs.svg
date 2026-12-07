@@ -138,7 +138,7 @@
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#3ac486" />
+      <circle cx="5" cy="6" r="5" fill="#0DC09D" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Nextflow 14.18%
       </text>
@@ -189,7 +189,7 @@
           data-testid="lang-donut"
           size="14.18"
           d="M 71.20199692394104 82.84249016085947 A 56.66666666666667 56.66666666666667 0 0 0 61.78028753604425 130.75909360600846"
-          stroke="#3ac486"
+          stroke="#0DC09D"
           fill="none"
           stroke-width="12">
         </path>
